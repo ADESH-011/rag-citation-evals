@@ -1,0 +1,8 @@
+{
+  "runs": 15,
+  "avg_retrieval_ms": 9.68,
+  "avg_rerank_ms": 3.68,
+  "avg_generation_ms": 30.13,
+  "total_p50_ms": 41.89,
+  "total_p90_ms": 43.45
+}

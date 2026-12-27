@@ -1,0 +1,45 @@
+{
+  "total_cases": 100,
+  "embedding_backend": "lsa",
+  "reranker_backend": "lexical_cross",
+  "hit_at_1": 0.8462,
+  "hit_at_3": 0.9872,
+  "hit_at_5": 0.9872,
+  "mrr": 0.9124,
+  "multi_hop_recall": 0.9167,
+  "refusal_accuracy": 1.0,
+  "false_refusals": 4,
+  "missed_refusals": 0,
+  "citation_precision": 1.0,
+  "faithfulness_score": 0.9679,
+  "by_query_type": {
+    "single_doc": {
+      "count": 56,
+      "hit_at_1": 0.8571,
+      "hit_at_5": 0.9821,
+      "mrr": 0.9167,
+      "all_clauses_recall": 0.9821
+    },
+    "table_lookup": {
+      "count": 10,
+      "hit_at_1": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 1.0,
+      "all_clauses_recall": 1.0
+    },
+    "multi_hop": {
+      "count": 6,
+      "hit_at_1": 0.5,
+      "hit_at_5": 1.0,
+      "mrr": 0.7222,
+      "all_clauses_recall": 0.8333
+    },
+    "cross_doc": {
+      "count": 6,
+      "hit_at_1": 0.8333,
+      "hit_at_5": 1.0,
+      "mrr": 0.9167,
+      "all_clauses_recall": 1.0
+    }
+  }
+}

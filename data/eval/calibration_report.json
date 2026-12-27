@@ -1,0 +1,48 @@
+{
+  "method": "5-fold StratifiedKFold grid search over (idf_coverage, max_tfidf_cosine)",
+  "total_cases": 100,
+  "recommended_thresholds": {
+    "refusal_min_idf_coverage": 0.46,
+    "refusal_min_tfidf_cosine": 0.14
+  },
+  "fold_thresholds": [
+    {
+      "min_idf_cov": 0.4,
+      "min_cos": 0.14
+    },
+    {
+      "min_idf_cov": 0.46,
+      "min_cos": 0.14
+    },
+    {
+      "min_idf_cov": 0.46,
+      "min_cos": 0.14
+    },
+    {
+      "min_idf_cov": 0.46,
+      "min_cos": 0.14
+    },
+    {
+      "min_idf_cov": 0.46,
+      "min_cos": 0.14
+    }
+  ],
+  "cross_validated": {
+    "answerable_recall": 0.9487,
+    "refusal_accuracy": 0.9545,
+    "balanced_accuracy": 0.9516,
+    "false_refusals": 4,
+    "missed_refusals": 1,
+    "brier_score": 0.0528,
+    "ece": 0.1055
+  },
+  "full_corpus_at_median_thresholds": {
+    "balanced_accuracy": 0.9744,
+    "answerable_recall": 0.9487,
+    "refusal_accuracy": 1.0,
+    "false_refusals": 4,
+    "missed_refusals": 0,
+    "brier": 0.0526,
+    "ece": 0.1095
+  }
+}
