@@ -1,0 +1,49 @@
+{
+  "corpus_name": "Northbridge University Academic Regulations, Syllabi & Policy Corpus (AY 2026-2027)",
+  "total_documents": 6,
+  "total_pages": 56,
+  "documents": [
+    {
+      "filename": "fin_aid_scholarships_2026.pdf",
+      "bytes": 24340,
+      "pages": 9,
+      "sha256": "ca4a9a4a4e989f1e49c66bf3449e304144514e7c0fff458fc6086a990cc80bdb",
+      "format": "pdf"
+    },
+    {
+      "filename": "grad_studies_and_fellowships_2026.pdf",
+      "bytes": 20732,
+      "pages": 8,
+      "sha256": "89973f8ff22a2bb4bc5205eea17f01efa970bc626250a600833628906f6d78d4",
+      "format": "pdf"
+    },
+    {
+      "filename": "reg_academic_code_2026.pdf",
+      "bytes": 39361,
+      "pages": 14,
+      "sha256": "5ee600745627267c03c5a9fed8c2fcc4b26b8faa4ee57ca3b8210a06ec760141",
+      "format": "pdf"
+    },
+    {
+      "filename": "res_it_research_policy_2026.pdf",
+      "bytes": 27238,
+      "pages": 10,
+      "sha256": "270705a7b4f3347e61a74810e941ba1d870eaf646015b6c6c095726ec681af0b",
+      "format": "pdf"
+    },
+    {
+      "filename": "syl_cs_curriculum_2026.pdf",
+      "bytes": 30836,
+      "pages": 11,
+      "sha256": "98ecce446448ffdd8a8c7275d26c7079b501ae7effce143ac80cdac85137ffc3",
+      "format": "pdf"
+    },
+    {
+      "filename": "university_regulations_handbook.txt",
+      "bytes": 10170,
+      "pages": 4,
+      "sha256": "465ff669a3566633c8a9c2a24d3a43299c652445e64c0c5974bd1a10935ea97d",
+      "format": "txt"
+    }
+  ]
+}
